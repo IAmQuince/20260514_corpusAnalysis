@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-corpus-workstation"
+version = "0.5.1"
+description = "Dockable desktop GUI for PDF corpus analysis with live corpus subsets, comparison exports, punctuation-aware sentence-frequency cards, styled export artifacts, and GitHub-ready packaging."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Scott Fackler"}]
+license = {text = "MIT"}
+dependencies = [
+  "PySide6>=6.7",
+  "pymupdf>=1.24",
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "Pillow>=10.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+pdf-corpus-workstation = "pdf_corpus_workstation.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/your-username/pdf-corpus-workstation"
+Issues = "https://github.com/your-username/pdf-corpus-workstation/issues"

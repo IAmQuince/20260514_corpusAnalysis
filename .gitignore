@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+.venv/
+venv/
+env/
+
+# Test/type/lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime artifacts
+logs/*
+!logs/.gitkeep
+exports/*
+!exports/.gitkeep
+!exports/social_artifacts/
+!exports/social_artifacts/.gitkeep
+!exports/reports/
+!exports/reports/.gitkeep
+!exports/charts/
+!exports/charts/.gitkeep
+!exports/data/
+!exports/data/.gitkeep
+!exports/bundles/
+!exports/bundles/.gitkeep
+!exports/sidecars/
+!exports/sidecars/.gitkeep
+diagnostics/*
+!diagnostics/.gitkeep
+sample_output/
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local user files
+*.local.json
+*.user.json
